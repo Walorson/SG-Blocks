@@ -2,6 +2,8 @@
 
 SG-Blocks is a web application for creating flowcharts so you can learn algorithmic thinking and programming. The application is quick to learn and easy to use once with a user-friendly interface.
 
+<img height="595" alt="sg-blocks" src="https://github.com/user-attachments/assets/343d048a-a202-488d-99be-8afb2ed5b181" />
+
 ## Use online (Latest Version)
 https://walorson.github.io/SG-Blocks/
 
